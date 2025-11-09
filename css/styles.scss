@@ -1,0 +1,22 @@
+// Variables de color
+$amarillo: #ffeb3b;
+$rojo: #f44336;
+$verde: #4caf50;
+
+// Mixin reutilizable
+@mixin caja-basica($bgcolor) {
+  margin: 10px;
+  padding: 10px;
+  background-color: $bgcolor;
+  color: #fff;
+  border-radius: 8px;
+}
+
+// Ejemplo de uso del mixin
+.alerta-roja {
+  @include caja-basica($rojo);
+}
+
+.alerta-verde {
+  @include caja-basica($verde);
+}
